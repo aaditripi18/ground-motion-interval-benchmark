@@ -1,0 +1,164 @@
+{
+ "nga_raw": 21540,
+ "nga complete core fields": [
+  21292,
+  578,
+  4095
+ ],
+ "nga M>=3": [
+  21288,
+  577,
+  4095
+ ],
+ "nga 0<=RJB<=300": [
+  20361,
+  577,
+  3870
+ ],
+ "nga quality flags 0/blank": [
+  20227,
+  577,
+  3868
+ ],
+ "nga positive targets": [
+  20227,
+  577,
+  3868
+ ],
+ "nga lowest usable freq <=1 Hz": [
+  19627,
+  561,
+  3844
+ ],
+ "nga first record per event-station": [
+  19619,
+  561,
+  3844
+ ],
+ "ita_raw": [
+  5778,
+  156
+ ],
+ "ita not shared with NGA-West2": [
+  4826,
+  104,
+  1417
+ ],
+ "ita complete core fields": [
+  4792,
+  102,
+  1388
+ ],
+ "ita M>=3": [
+  4792,
+  102,
+  1388
+ ],
+ "ita 0<=RJB<=300": [
+  4792,
+  102,
+  1388
+ ],
+ "ita not late triggered": [
+  4779,
+  99,
+  1382
+ ],
+ "ita positive targets": [
+  4779,
+  99,
+  1382
+ ],
+ "ita lowest usable freq <=1 Hz": [
+  4779,
+  99,
+  1382
+ ],
+ "ita shared events removed": 52,
+ "ita stations <0.5 km of an NGA station": [
+  282,
+  675
+ ],
+ "nga subgroups": {
+  "M>=6": [
+   5444,
+   86
+  ],
+  "RJB<=30": [
+   3187,
+   462
+  ],
+  "both": 749
+ },
+ "ita subgroups": {
+  "M>=6": [
+   1107,
+   9
+  ],
+  "RJB<=30": [
+   998,
+   91
+  ],
+  "both": 180
+ },
+ "ita nations": {
+  "IT": 4076,
+  "US": 191,
+  "NZ": 169,
+  "FR": 112,
+  "JP": 74,
+  "IR": 51,
+  "SI": 34,
+  "TR": 16,
+  "HR": 10
+ },
+ "ita rjb from epicentral": 3273,
+ "split sizes min/median/max": {
+  "R1": [
+   1130,
+   1263,
+   1357
+  ],
+  "R2": [
+   2600,
+   2945,
+   4018
+  ],
+  "R3": [
+   2776,
+   3176,
+   3493
+  ],
+  "R4": [
+   581,
+   732,
+   1028
+  ],
+  "fit": [
+   10398,
+   11505,
+   12085
+  ],
+  "P_cal": [
+   568,
+   724,
+   817
+  ],
+  "P_train": [
+   5332,
+   6535,
+   7252
+  ]
+ },
+ "R4 per seed events; M>=6 records,events; RJB<=30 records (median)": [
+  84.5,
+  216.5,
+  14.0,
+  128.0
+ ],
+ "R4 union over seeds: events, stations, records": [
+  428,
+  2141,
+  6583
+ ]
+}

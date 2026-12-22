@@ -1,0 +1,3 @@
+0.0 reps 15 weighted cov P 0.9109 naive 0.8929 | record cov P 0.8971 naive 0.8854 | inf 0.0028
+0.5 reps 15 weighted cov P 0.9211 naive 0.9074 | record cov P 0.9132 naive 0.9021 | inf 0.0000
+1.0 reps 15 weighted cov P 0.9088 naive 0.9009 | record cov P 0.9028 naive 0.9012 | inf 0.0000

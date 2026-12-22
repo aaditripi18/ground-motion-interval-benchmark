@@ -1,0 +1,11 @@
+# record-level data: never commit (NGA-West2 is copyright of the UC Regents)
+data_clean/
+data_raw/*
+!data_raw/SHA256SUMS.txt
+results/pred_*
+results_synth/
+paper/figures/
+
+__pycache__/
+.venv/
+*.tmp
