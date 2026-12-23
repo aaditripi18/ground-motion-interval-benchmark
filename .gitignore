@@ -3,6 +3,7 @@ data_clean/
 data_raw/*
 !data_raw/SHA256SUMS.txt
 results/pred_*
+results/explore/matched_*
 results_synth/
 paper/figures/
 

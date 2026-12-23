@@ -1,7 +1,7 @@
 # Reliability benchmark of 90% ground-motion prediction intervals
 
 Code, protocol, split indices and aggregated results for the manuscript *Most 90% ground-motion prediction intervals
-under-cover at unseen earthquakes and stations and in a new region* (A. Tripathi and P. Krishnamoorthy).
+undercover at unseen earthquakes and stations and in a new region* (A. Tripathi and P. Krishnamoorthy).
 
 Nine ways of building 90% intervals for PGA, SA(0.2 s) and SA(1.0 s) are fitted once per seed on NGA-West2 and scored in
 five regimes: random records (R1), unseen earthquakes (R2), unseen stations (R3), both unseen (R4, primary) and the
@@ -41,10 +41,18 @@ in `AMENDMENTS.md`.
 
 The protocol was hashed before any model was fitted to real targets. It was not deposited in a public registry.
 
+## Exploratory sensitivity analyses (amendment A4)
+
+These were added after all results had been seen and do not affect the gates. With both the earthquake and the station
+unseen, CQR given the same training and calibration sizes as CES-CP covered 84.3% (PGA), 85.2% (SA 0.2 s) and 81.7%
+(SA 1.0 s), so sample size does not explain why CQR undercovers. The 95% intervals for the difference in mean interval
+score between CES-CP and CQR include zero for all three targets. Against the quantile forest, only the PGA interval
+excludes zero, in favour of the forest.
+
 ## Contents
 
 ```
-PROTOCOL.md, AMENDMENTS.md        protocol v1.0 and the three dated amendments
+PROTOCOL.md, AMENDMENTS.md        protocol v1.0 and the four dated amendments
 *_FREEZE*.sha256                  hashes recorded before the run and after amendment A2
 src/xlsx_to_csv.py                convert the PEER workbook to CSV
 src/prepare_data.py               filters, overlap removal and split roles
@@ -54,11 +62,12 @@ src/analyze.py                    metrics, tests, bootstrap intervals and gates
 splits/splits.csv                 NGA-West2 record sequence number, roles and regime for ten seeds
 results/out/                      aggregated results: metrics, tests, confidence intervals, gates
 explore/                          exploratory analyses made after the results were seen
+results/explore/sensitivity.json  matched-size control and paired score differences (amendment A4)
 checks/                           unit tests, split checks and the simulation of the calibration rule
 paper/make_figures.py             Figures 1-5
 ```
 
-`AMENDMENTS.md` was extended after the second hash file was written (amendment A3), so its current hash differs from
+`AMENDMENTS.md` was extended after the second hash file was written (amendments A3 and A4), so its current hash differs from
 the ones listed. `src/prepare_data.py` differs from its hash in `PROTOCOL_FREEZE.sha256` because amendment A2 corrected
 the damping file path; its current hash is in `CODE_FREEZE_A2.sha256`. The hash files also list the cleaned tables, which are not included here.
 
@@ -91,6 +100,8 @@ python src/analyze.py results results/out
 python explore/transfer.py
 python explore/share_better.py
 python explore/normality.py
+python explore/matched_cqr.py 4              # amendment A4, about 5 minutes
+python explore/paired_ci.py
 python paper/make_figures.py
 ```
 
@@ -100,3 +111,9 @@ python paper/make_figures.py
 
 The code is under the MIT licence. Please also cite the NGA-West2 database (https://doi.org/10.1193/070913EQS197M) and
 the ITA18 flatfile and model (https://doi.org/10.1785/0120180210).
+
+## Versions
+
+- **v1.0.1** adds amendment A4 with its code and results, and restyles the figures. The protocol, splits, gates and
+  original results are unchanged.
+- **v1.0.0** is the first release.

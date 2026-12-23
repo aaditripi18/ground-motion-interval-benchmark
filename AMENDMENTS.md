@@ -28,3 +28,12 @@
 ## A3, 2026-12-22, AFTER the PGA results were seen: change of framing
 
 The author chose to present the study as a reliability benchmark of 90% ground-motion intervals, not as a paper claiming a better method. The five gates and the NOT SUPPORTED verdict stay in the paper unchanged. CES-CP is reported as one of the compared methods. The benchmark framing was chosen after seeing results and will be described that way. Every analysis added from here on is labelled exploratory.
+
+## A4, 2026-12-22, AFTER all results had been seen: two exploratory sensitivity analyses
+
+Written before either analysis was run. Neither is part of the protocol, neither can change a gate, and `results/out/` is not modified. Both are reported whatever they show, in Supplementary Table S16. The earlier Table S16 (transfer) becomes S17.
+
+1. **CQR-matched.** CES-CP trains and calibrates on fewer records than CQR, so the two differ in sample size as well as in what is held out. CQR-matched is CQR given the same number of training and calibration records as CES-CP in the same seed (medians 6,535 and 724), drawn at random without replacement from the fitting block. Learner, tuning, score, calibration rule and seeds are those of CQR in `src/run.py`. It is scored on R4 for all ten seeds and three targets.
+2. **Paired score differences.** 95% percentile intervals for the difference in mean event-level Winkler score (CES-CP minus CQR, quantile forest and CQR-matched) in R4, from the same 2,000 two-way event and station resamples as in `src/analyze.py`. No multiplicity correction is applied.
+
+Code: `explore/matched_cqr.py` and `explore/paired_ci.py`. Outputs: `results/explore/`.
