@@ -1,7 +1,7 @@
 # Reliability benchmark of 90% ground-motion prediction intervals
 
 Code, protocol, split indices and aggregated results for the manuscript *Most 90% ground-motion prediction intervals
-undercover at unseen earthquakes and stations and in a new region* (A. Tripathi and P. Krishnamoorthy).
+fail to reach nominal coverage for unseen earthquakes, stations and in a new region* (A. Tripathi and P. Krishnamoorthy).
 
 Nine ways of building 90% intervals for PGA, SA(0.2 s) and SA(1.0 s) are fitted once per seed on NGA-West2 and scored in
 five regimes: random records (R1), unseen earthquakes (R2), unseen stations (R3), both unseen (R4, primary) and the
